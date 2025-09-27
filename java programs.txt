@@ -1,0 +1,100 @@
+1.Greatest
+import java.util.*;
+class Greater {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		System.out.println("enter the first number");
+		int a=s.nextInt();
+		System.out.println("enter the second number");
+        int b=s.nextInt();
+        System.out.println("enter the third number");
+		int c=s.nextInt();
+        if(a>b && a>c){
+            System.out.println("a is greater");
+        }
+        else if(b>a && b>c){
+            System.out.println("b is greater");
+        }
+        else{
+            System.out.println("c is greater");
+        }
+            
+        }
+	}
+
+        
+
+
+
+2.Postitive,negative,zero:
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+    Scanner s=new Scanner(System.in);
+    int num=s.nextInt();
+        if(num>0){
+        System.out.println("positive number");
+        }
+        else if(num<0){
+            System.out.println("negative number");
+        }
+        else{
+             System.out.println("zero");
+            
+        }
+            
+            
+        }
+        
+    }
+
+
+
+
+
+
+
+3.Greatest amoung two:
+import java.util.*;
+class Greater {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		System.out.println("enter the first number");
+		int a=s.nextInt();
+		System.out.println("enter the second number");
+        int b=s.nextInt();
+        if(a>b){
+            System.out.println("a is greater");
+        }else{
+            System.out.println("b is greater");
+            
+        }
+	}
+}
+        
+4.Odd or even:
+class Main {
+    public static void main(String[] args) {
+        int num = 10;
+        int no = 15;
+        if(num%2==0){
+        System.out.println("even num");
+        
+    }
+    else{
+        System.out.println("odd num");
+        
+    }
+}
+}
+
+5.Voting system
+class Main {
+    public static void main(String[] args) {
+        int age=45;
+        if (age>=18){
+        System.out.println("eligible to vote");
+        }
+    }
+}
+

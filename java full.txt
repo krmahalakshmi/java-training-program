@@ -1,0 +1,1310 @@
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    for(int i=1;i<=n;i++) 
+	    {
+	        for(int j=1;j<=i;j++)
+	        {
+	            System.out.print("* ");
+	        }
+	        System.out.println();
+	    }
+	}
+}
+
+
+
+
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    for(int i=n;i>0;i++) 
+	    {
+	        for(int j=1;j<=i;j++)
+	        {
+	            System.out.print("* ");
+	        }
+	        System.out.println();
+	 }
+	}
+}
+
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+	import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    for(int i=1;i<=n;i++) 
+	    {
+	        for(int j=1;j<=i;j++)
+	        {
+	            System.out.print(j+" ");
+	        }
+	        System.out.println();
+	    }
+	}
+}
+
+
+
+OUTPUT
+n= 5
+1
+1 2
+1 2 3
+1 2 3 4
+1 2 3 4 5
+
+
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    for(int i=1;i<=n;i++) 
+	    {
+	        for(int j=1;j<=i;j++)
+	        {
+	            if(i%2==0) {
+	                System.out.println("$ ");
+	            }
+	            else
+	            {
+	            System.out.print(j+" ");
+	        }
+	        }
+	        System.out.println();
+	    }
+	}
+}
+
+
+Output
+n= 5
+1
+$ $
+1 2 3
+$ $ $ $
+1 2 3 4 5
+
+
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    for(int i=1;i<=n;i++) 
+	    {
+	        for(int j=1;j<=n;j++)
+	        {
+	            if(i==1 || i==n || j==1 || j==n) {
+	       
+	                System.out.print("*");
+	        }
+	        else {
+	            System.out.print(" ");
+	        }
+	        }
+	        
+	        System.out.println();
+	    }
+}
+}
+
+
+
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	   int counter = 1;
+	    for(int i=1;i<=n;i++) 
+	    {
+	        for(int j=1;j<=n;j++)
+	        {
+	            System.out.print(counter+" ");
+	            counter = counter+1;
+	            
+	        }
+	        
+	        System.out.println();
+	        }
+	    }
+	}
+Output:
+1 2 3 4 5
+ 6 7 8 9 10
+11 12 13 14 15
+ 16 17 18 19 20
+21 22 23 24 25
+
+
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    for(int i=1;i<=n;i++) 
+	    {
+	        for(int j=1;j<=n;j++)
+	        {
+	            System.out.print(" ");
+	        }
+	        for(int k=1;k<=i;k++) {
+	        
+	        System.out.print(i+" ");
+	        }
+	        System.out.println();
+	    }
+	}
+}
+
+
+
+
+
+Output:
+1
+1 2
+1 2 31 2 3 4 
+1 2 3 4 5
+
+
+
+
+	ARRAY
+
+/******************************************************************************
+
+                            Online Java Compile
+Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+   int n = sc.nextInt();
+   int a[] = new int[n];
+   for(int i=0;i<n;i++) 
+   {
+       a[i] = sc.nextInt();
+   }
+   int k = sc.nextInt();
+   k = k % n;
+   for(int j=0;j<k;j++) {
+   int temp =a[0];
+   for(int i=1;i<n;i++) {
+       a[i-1] =a[i];
+   }
+   a[n-1] = temp;
+   }
+   System.out.println(Arrays.toString(a));
+	}
+	
+	} 
+
+Output
+[1,2,3,4,5]
+[3,4,5,1,2]
+
+
+
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+   int n = sc.nextInt();
+   int a[] = new int[n];
+   for(int i=0;i<n;i++) 
+   {
+       a[i] = sc.nextInt();
+   }
+   
+   int temp =a[0];
+   for(int i=1;i<=n-1;i++) {
+       a[i-1] =a[i];
+   }
+   a[n-1] = temp;
+   System.out.println(Arrays.toString(a));
+	}
+	}
+
+
+Output
+
+[1,2,3,4,5]
+[2,3,4,5,1]
+
+
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+   int n = sc.nextInt();
+   int a[] = new int[n];
+   for(int i=0;i<n;i++) 
+   {
+       a[i] = sc.nextInt();
+   }
+   for(int i=1;i<n/2;i++) {
+       int temp =a[i];
+       a[i] =a[n-1-i];
+   a[n-1-i] = temp;
+   }
+   System.out.println(Arrays.toString(a));
+	}
+	}
+
+OUTPUT
+[1,2,3,4,5]
+[1,4,3,2,5]
+
+
+
+STRING
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s1 = "ABETHA MAHENDRAVARMAN";
+	    int length = s1.length();
+		System.out.println("Length of the String" +length);
+	}
+}
+
+
+
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s1 = sc.nextLine();
+	    for(int i = s1.length() - 1;i>=0;i--)
+		{
+		    System.out.print(s1.charAt(i));
+		}
+	}
+}
+
+
+
+
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s1 = sc.nextLine();
+	   String s2 = sc.nextLine();
+	   if(s1.equals(s2)) {
+	   System.out.println("Strings are equal");
+	   }
+	   else
+	   {
+	   System.out.println("Strings are not equal");    
+	   }
+}
+}
+
+CONDITIONAL AND LOOPING:
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter a number: ");
+	    int n = sc.nextInt();
+	    if(n%2==0) {
+	     System.out.println("even number");
+	    } else {
+	        System.out.println("odd number");
+	    }
+	}
+}
+
+
+
+
+
+
+
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter a number: ");
+	    int n = sc.nextInt();
+	    if(n%2==0) {
+	     System.out.println("even number");
+	    } else {
+	        System.out.println("odd number");
+	    }
+	}
+}
+
+
+
+
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter a number: ");
+	    int n = sc.nextInt();
+	    if(n%2==0) {
+	     System.out.println("even number");
+	    } else {
+	        System.out.println("odd number");
+	    }
+	}
+}
+
+
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter a number: ");
+	    int n = sc.nextInt();
+	    if(n%2==0) {
+	     System.out.println("even number");
+	    } else {
+	        System.out.println("odd number");
+	    }
+	}
+}
+
+
+
+
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+    public static void main(String [] args) {
+	System.out.println("Hello World");
+    }
+}
+
+
+
+
+
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+    public static void main(String [] args) {
+	System.out.println("I need cofee too!!");
+	System.out.println("I need cofee too!!");
+    System.out.println("I need cofee too!!");
+
+    }
+}
+
+
+
+
+
+
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner Sc = new Scanner(System.in);
+	    String name =Sc.nextLine();
+		System.out.println("Welcome "+name);
+	}
+}
+
+**********************************************************
+ import java.util.Scanner;
+
+public class Solution {
+
+    public static double calculateGrossSalary(int basicSalary) {
+        double hra, da;
+
+        if (basicSalary < 15000) {
+            hra = 0.15 * basicSalary;
+            da = 0.90 * basicSalary;
+        } else {
+            hra = 5000;
+            da = 0.98 * basicSalary;
+        }
+
+        return basicSalary + hra + da;
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int basicSalary = sc.nextInt();
+        sc.close();
+
+        double grossSalary = calculateGrossSalary(basicSalary);
+
+        // Print result formatted to 2 decimal places
+        System.out.printf("%.2f\n", grossSalary);
+    }
+}
+import java.util.Scanner;
+
+public class Solution {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        String name = sc.nextLine();
+        int arrears = sc.nextInt();
+        int cpga = sc.nextInt();
+        sc.close();
+
+        System.out.println("Name of the Student:" + name);
+
+        boolean eligible = false;
+
+        if (arrears == 1 && cpga > 70) {
+            eligible = true;
+        } else if ((arrears == 1 || arrears == 2) && cpga > 75) {
+            eligible = true;
+        } else {
+            eligible = false;
+        }
+
+        if (eligible) {
+            System.out.println(name + " is Eligible for Placement");
+        } else {
+            System.out.println(name + " is Not Eligible for Placement");
+        }
+    }
+}
+import java.util.Scanner;
+
+public class Solution {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int balance = sc.nextInt();
+        int process = sc.nextInt();
+
+        switch(process) {
+            case 1: 
+                int depositAmount = sc.nextInt();
+                balance += depositAmount;
+                System.out.println(balance);
+                break;
+
+            case 2: 
+                int withdrawAmount = sc.nextInt();
+                if (withdrawAmount > balance) {
+                    System.out.println("Insufficient Balance");
+                } else {
+                    balance -= withdrawAmount;
+                    System.out.println(balance);
+                }
+                break;
+
+            default:
+                System.out.println("Invalid Input");
+                break;
+        }
+
+        sc.close();
+    }
+}
+import java.util.Scanner;
+
+public class Solution {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        char ch = sc.next().charAt(0);
+        sc.close();
+
+        // Check if input is an alphabet letter
+        if (!Character.isLetter(ch)) {
+            System.out.println("Invalid Input");
+            return;
+        }
+
+        // Convert to lowercase for simplicity
+        char lowerCh = Character.toLowerCase(ch);
+
+        // Check vowels
+        if (lowerCh == 'a' || lowerCh == 'e' || lowerCh == 'i' || lowerCh == 'o' || lowerCh == 'u') {
+            System.out.println("The Character " + ch + " is Vowel");
+        } else {
+            System.out.println("The Character " + ch + " is Consonant");
+        }
+    }
+}
+import java.util.Scanner;
+
+public class Solution {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        // Read student name
+        String name = sc.nextLine();
+
+        // Read marks for 5 subjects
+        int m1 = sc.nextInt();
+        int m2 = sc.nextInt();
+        int m3 = sc.nextInt();
+        int m4 = sc.nextInt();
+        int m5 = sc.nextInt();
+        sc.close();
+
+        // Calculate total and average
+        int total = m1 + m2 + m3 + m4 + m5;
+        double average = total / 5.0;
+
+        // Determine grade based on average
+        String grade;
+        if (average == 100) {
+            grade = "S";
+        } else if (average >= 90) {
+            grade = "A";
+        } else if (average >= 80) {
+            grade = "B";
+        } else if (average >= 70) {
+            grade = "C";
+        } else if (average >= 60) {
+            grade = "D";
+        } else if (average >= 50) {
+            grade = "E";
+        } else {
+            grade = "Fail";
+        }
+
+        // Print results
+        System.out.println("Name of the Student:" + name);
+        System.out.println("Total Mark:" + total);
+        System.out.println("Average Mark:" + average);
+        System.out.println("Grade Mark:" + grade);
+    }
+}
+
+import java.util.Scanner;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int dayNumber = sc.nextInt();
+        sc.close();
+
+        switch(dayNumber) {
+            case 1:
+                System.out.println("Monday");
+                break;
+            case 2:
+                System.out.println("Tuesday");
+                break;
+            case 3:
+                System.out.println("Wednesday");
+                break;
+            case 4:
+                System.out.println("Thursday");
+                break;
+            case 5:
+                System.out.println("Friday");
+                break;
+            case 6:
+                System.out.println("Saturday");
+                break;
+            case 7:
+                System.out.println("Sunday");
+                break;
+            default:
+                System.out.println("Enter a valid Input");
+        }
+    }
+}
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = sc.nextInt();
+        if(a>b || a>c) {
+            System.out.println("a is largest then b and c" );
+        }
+        else if(b>c) {
+            System.out.println("b is largest then a and c");
+        }
+        else
+        {
+            System.out.println("c is largest then a and b");
+        }
+    }
+}
+import java.util.Scanner;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int num1 = sc.nextInt();
+        int num2 = sc.nextInt();
+        char operator = sc.next().charAt(0);
+
+        switch (operator) {
+            case '+':
+                System.out.println("Addition of two number is " + (num1 + num2) + ".0");
+                break;
+            case '-':
+                System.out.println("Subtraction of two number is " + (num1 - num2) + ".0");
+                break;
+            case '*':
+                System.out.println("Multiplication of two number is " + (num1 * num2) + ".0");
+                break;
+            case '/':
+                if (num2 != 0) {
+                    System.out.println("Division of two number is " + ((double)num1 / num2));
+                } else {
+                    System.out.println("Invalid Input"); // Avoid divide by zero
+                }
+                break;
+            case '%':
+                if (num2 != 0) {
+                    System.out.println("Modulo of two number is " + (num1 % num2) + ".0");
+                } else {
+                    System.out.println("Invalid Input");
+                }
+                break;
+            default:
+                System.out.println("Invalid Input");
+        }
+
+        sc.close();
+    }
+}
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        if(num>0) {
+            System.out.println("positive");
+    } else if(num<0) {
+            System.out.println("negative");
+    } else {
+            System.out.println("zero");
+        }
+        }
+        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
+}
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num =sc.nextInt();
+        if(num>=100 && num<=999){
+            int firstDigit = num/100;
+            int lastDigit = num%10;
+            if(firstDigit == lastDigit) {
+                System.out.println("palindrome");
+            } else {
+                System.out.println("not palindrome");
+            } 
+        } else {
+                System.out.println("Invalid Input");
+            }
+        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
+    }
+}
+
+LOOPING
+
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();        
+
+        
+
+        int temp = n;
+
+        int sum = 0;
+
+        
+
+
+
+        while (temp > 0) {
+
+            sum += temp % 10;
+
+            temp /= 10;
+
+        }
+
+
+        if (n % sum == 0) {
+
+            System.out.println("Harshad Number");
+
+        } else {
+
+            System.out.println("Not Harshad Number");
+
+        }
+
+    }
+
+}
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();        
+
+        
+
+        int temp = n;
+
+        int sum = 0;
+
+        
+
+
+
+        while (temp > 0) {
+
+            sum += temp % 10;
+
+            temp /= 10;
+
+        }
+
+
+        if (n % sum == 0) {
+
+            System.out.println("Harshad Number");
+
+        } else {
+
+            System.out.println("Not Harshad Number");
+
+        }
+
+    }
+
+}
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        int sum = 0;
+        for(int i=1;i<num;i++){
+            if(num%i==0){
+                sum=sum+i;
+            }
+        }
+            if(sum>num) {
+                System.out.println("Abundant Number");
+            }else{
+                System.out.println("Not Abundant Number");
+            }
+        }
+    }               
+        
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        if(n>99){
+            int sum = 0;
+            int temp = n;
+         while(temp > 0) {
+             sum += temp%10;
+             temp /= 10;
+         }
+            System.out.println("Sum of digit is " +sum);
+    } else {
+            System.out.println("Invalid Input");
+        }
+    }
+}  
+
+
+import java.util.*;
+public class Solution {
+
+    public static void main(String[] args) {
+
+        Scanner s = new Scanner(System.in);
+
+        
+
+        int n1 = s.nextInt();
+
+        int n2 = s.nextInt();
+
+        
+
+        if (n1 < 1 || n1 > 20 || n2 < 1 || n2 > 20 || n1 > n2) {
+
+            System.out.println("Invalid Input");
+
+        } else {
+
+            long a = 0;
+
+            long b = 1;
+
+            long sum = 0;
+
+            for (int i = 1; i <= n2; i++) {
+
+                if (i >= n1) {
+
+                    sum += a;
+
+                }
+                long c = a + b;
+
+                a = b;
+
+                b = c;
+
+            }
+
+            
+
+            System.out.println("The Sum of Fibonacci value is " + (float)sum);
+
+        }
+
+    }
+
+}
+import java.util.*;
+
+public class Solution {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        
+        if (n < 1 || n > 9) {
+            System.out.println("Invalid Input");
+        } else {
+            for (int i = 1; i <= n; i++) {
+                System.out.println(n + " x " + i + " = " + (n * i));
+            }
+        }
+    }
+}
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+
+        if (n > 0 && m > 0 && n < 30 && m < 30 && n <= m) {
+            int sum = 0;
+            for (int i = n; i <= m; i++) {
+                if (i % 2 == 0) {
+                    sum += i;
+                }
+            }
+            System.out.println(sum);
+        } else {
+            System.out.println("Invalid Input");
+        }
+    }
+}
+import java.util.*;
+
+public class Solution {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        
+        int temp = num;
+        int digits = String.valueOf(num).length(); // number of digits
+        int sum = 0;
+        
+        while (temp > 0) {
+            int digit = temp % 10;
+            sum += Math.pow(digit, digits);
+            temp /= 10;
+        }
+        
+        if (sum == num) {
+            System.out.println("Yes");
+        } else {
+            System.out.println("No");
+        }
+    }
+}
+import java.util.*;
+
+public class Solution {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String num = sc.nextLine().trim();
+        
+        // check if number has at least 2 digits
+        if (num.length() < 2) {
+            System.out.println("STDOUT");
+            return;
+        }
+        
+        // swap first two digits
+        char first = num.charAt(0);
+        char second = num.charAt(1);
+        
+        String swapped = "" + second + first;
+        System.out.println(swapped);
+    }
+}
+import java.util.*;
+
+public class Solution {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        if (n <= 0 || n >= 1000000000) {
+            System.out.println("Invalid Input");
+            return;
+        }
+
+        int rev = 0;
+        while (n > 0) {
+            int digit = n % 10;
+            rev = rev * 10 + digit;
+            n /= 10;
+        }
+
+        System.out.println(rev);
+    }
+}
+import java.util.*;
+
+public class Solution {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        if (n <= 0 || n >= 1000000000) {
+            System.out.println("Invalid Input");
+            return;
+        }
+
+        int rev = 0;
+        while (n > 0) {
+            int digit = n % 10;
+            rev = rev * 10 + digit;
+            n /= 10;
+        }
+
+        System.out.println(rev);
+    }
+}
+import java.util.*;
+
+public class Solution {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        System.out.println("Enter a number");
+        int count = 0;
+
+        System.out.println(n);  // print starting number
+
+        while (n != 1) {
+            if (n % 2 == 0) {
+                n = n / 2;
+            } else {
+                n = 3 * n + 1;
+            }
+            System.out.println(n); // print sequence
+            count++;
+        }
+
+        System.out.println("count:" + count);
+}
+}
+STRING
+import java.util.*;
+public class Solution {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1 = sc.nextLine();
+        int length = s1.length();
+        for(int i=s1.length() - 1;i>=0;i--) {
+            System.out.print(s1.charAt(i));
+        }
+    }
+}
+import java.util.*;
+public class Solution {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1 = sc.nextLine();
+        String result = s1.replaceAll(" ","");
+        System.out.println(result);
+        }
+        
+    
+    }
+import java.io.*;
+import java.util.*;
+import java.text.*;
+import java.math.*;
+import java.util.regex.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+        String s1 = sc.nextLine();
+        String ans="";
+        for(int i=0;i<s1.length();i++) 
+        {
+            char ch = s1.charAt(i);
+            if(ch!= 'a' && ch!= 'e' && ch!= 'i' && ch!= 'o' && ch!= 'u' && ch!= 'A' && ch!= 'E' && ch!= 'I' && ch!= 'O' && ch!= 'U') {
+            ans = ans + ch;
+            }
+        }
+        System.out.println(ans);
+    }
+}
+import java.io.*;
+import java.util.*;
+import java.text.*;
+import java.math.*;
+import java.util.regex.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+        String s1 = sc.nextLine();
+        String ans="";
+        for(int i=0;i<s1.length();i++) 
+        {
+            char ch = s1.charAt(i);
+            if(ch!= 'a' && ch!= 'e' && ch!= 'i' && ch!= 'o' && ch!= 'u' && ch!= 'A' && ch!= 'E' && ch!= 'I' && ch!= 'O' && ch!= 'U') {
+            ans = ans + ch;
+            }
+        }
+        System.out.println(ans);
+    }
+}
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+                Scanner sc = new Scanner(System.in);
+                String s1 = sc.nextLine().trim();
+                String s2 = sc.nextLine().trim();
+                String result =s1+s2;
+                System.out.println(result);
+                
+    }
+}
+import java.util.*;
+public class Solution {
+ public static void main(String[] args) {
+     Scanner sc = new Scanner(System.in);
+     String s1 = sc.nextLine();
+     int count = 0;
+     for(int i=0;i<s1.length();i++) {
+         char ch = s1.charAt(i);
+         if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u'||ch=='A'||ch=='E'|ch=='I'||ch=='O'||ch=='U') {
+             count++;
+         }
+     }
+     System.out.println(count);
+     
+    }
+}
